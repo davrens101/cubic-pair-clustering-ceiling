@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/cubic-pair-clustering-ceiling; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24412193>
+
 # A fourth-power strong-coupling ceiling for electronic pair clustering on hypercubic lattices in three and more dimensions
 Research record: [A fourth-power strong-coupling ceiling for electronic pair clustering on hypercubic lattices in three and more dimensions](https://supermatics.io/research/cubic-pair-clustering-ceiling).
 
