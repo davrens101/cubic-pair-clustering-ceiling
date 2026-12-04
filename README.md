@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24412193>
-
 # A fourth-power strong-coupling ceiling for electronic pair clustering on hypercubic lattices in three and more dimensions
+
+Replay the finite checks for a fourth-power strong-coupling ceiling on hypercubic lattices in three and higher dimensions.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `(cd replay && python -B replay.py)`.
+
 Research record: [A fourth-power strong-coupling ceiling for electronic pair clustering on hypercubic lattices in three and more dimensions](https://doi.org/10.5281/zenodo.24412193).
 
 Davis Rens, SuperMatics (acquired 2026) ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
@@ -111,3 +112,7 @@ preprint is distributed under CC-BY-4.0 through its Zenodo record.
 AI agents generated proofs, certificates, code, and manuscript drafts and edits under
 D. Rens' direction and review. Separate AI agents performed the independent reviews of the
 cited records. This preprint has not been peer reviewed.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
