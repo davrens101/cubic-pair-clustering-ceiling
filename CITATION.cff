@@ -4,10 +4,10 @@ title: 'Replay supplement for A fourth-power strong-coupling ceiling for electro
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
 doi: 10.5281/zenodo.24412195
-url: https://supermatics.io/research/cubic-pair-clustering-ceiling
+url: https://doi.org/10.5281/zenodo.24412193
 version: 1.0.0
 date-released: 2026-11-20
 license: Apache-2.0
@@ -18,7 +18,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24412193
@@ -29,7 +29,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24380128
@@ -38,7 +38,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24380140
@@ -48,7 +48,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24372238
@@ -58,7 +58,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24366508

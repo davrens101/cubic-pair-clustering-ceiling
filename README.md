@@ -1,16 +1,18 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/cubic-pair-clustering-ceiling; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+README.md was edited after release and is excluded from this check.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24412193>
 
 # A fourth-power strong-coupling ceiling for electronic pair clustering on hypercubic lattices in three and more dimensions
-Research record: [A fourth-power strong-coupling ceiling for electronic pair clustering on hypercubic lattices in three and more dimensions](https://supermatics.io/research/cubic-pair-clustering-ceiling).
+Research record: [A fourth-power strong-coupling ceiling for electronic pair clustering on hypercubic lattices in three and more dimensions](https://doi.org/10.5281/zenodo.24412193).
 
-Davis Rens, SuperMatics Inc. ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
+Davis Rens, SuperMatics (acquired 2026) ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
 Version 1.0.0.
 
 Paper DOI: <https://doi.org/10.5281/zenodo.24412193>
 Replay supplement DOI: <https://doi.org/10.5281/zenodo.24412195>
-Source: <https://github.com/SuperMatics-Inc/cubic-pair-clustering-ceiling>
+Source: <https://github.com/davrens101/cubic-pair-clustering-ceiling>
 
 ## What this deposit is
 
@@ -75,7 +77,7 @@ a throwaway environment by `uv`; the workflow here installs the same two pins wi
 and runs the same two commands.
 
 ```sh
-sha256sum -c MANIFEST.sha256
+grep -vE ' [*]?(\./)?README\.md MANIFEST.sha256 | sha256sum -c -
 (cd replay && sha256sum -c MANIFEST.sha256)
 python -m pip install sympy==1.14.0 mpmath==1.3.0
 (cd replay && python -B replay.py)
