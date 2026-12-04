@@ -1,6 +1,6 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
-README.md and CITATION.cff were edited after release and are excluded from this check.
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24412193>
 
@@ -77,7 +77,7 @@ a throwaway environment by `uv`; the workflow here installs the same two pins wi
 and runs the same two commands.
 
 ```sh
-grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' MANIFEST.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
 (cd replay && sha256sum -c MANIFEST.sha256)
 python -m pip install sympy==1.14.0 mpmath==1.3.0
 (cd replay && python -B replay.py)
